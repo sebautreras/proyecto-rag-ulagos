@@ -1,7 +1,8 @@
 # Proyecto RA II: Experimentación con LLMs y Desarrollo de un Sistema RAG
 
-**Asignatura:** Electivo Profesional: Deep Learning (Universidad de Los Lagos)  
-**Docente:** Joel Torres Carrasco  
+**Asignatura:** Electivo Profesional: Deep Learning
+**Docente:** Joel Torres Carrasco
+**Integrantes:** Sebastiàn Utreras y Melian Lucabeche
 
 ## Estructura del Proyecto
 
