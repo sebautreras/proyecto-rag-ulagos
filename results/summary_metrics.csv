@@ -1,0 +1,4 @@
+model,total_runs,errors,truncations,answerable_em,answerable_f1,false_abstention_rate,unanswerable_abstention_acc,overall_em,overall_f1,rep_consistency,mean_load_ms,mean_inference_ms,mean_total_ms,mean_tokens_per_sec
+llama3.2:3b,40,0,0,0.875,0.9359,0.0,0.0,0.7,0.7487,1.0,87.47,468.95,571.82,82.41
+qwen2.5:7b,40,0,0,0.625,0.8035,0.0,0.5,0.6,0.7428,1.0,1121.15,2125.64,3256.31,25.31
+gemma2:9b,40,0,0,0.75,0.9047,0.0,0.0,0.6,0.7237,1.0,1453.7,4945.68,6438.11,9.62

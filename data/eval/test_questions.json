@@ -1,0 +1,286 @@
+[
+  {
+    "question_id": "test_01",
+    "split": "test",
+    "doc_id": "doc_09",
+    "title": "Pharmacy",
+    "squad_id": "5726d8bd708984140094d35b",
+    "question": "What word is the word pharmacy taken from?",
+    "is_impossible": false,
+    "reference_answer": "its root word pharma",
+    "all_reference_answers": [
+      "its root word pharma",
+      "pharma"
+    ],
+    "evidence_span": "The word pharmacy is derived from its root word pharma which was a term used since the 15th–17th centuries."
+  },
+  {
+    "question_id": "test_02",
+    "split": "test",
+    "doc_id": "doc_09",
+    "title": "Pharmacy",
+    "squad_id": "5726d8bd708984140094d35c",
+    "question": "What goods were sold in a pharma?",
+    "is_impossible": false,
+    "reference_answer": "ingredients for medicines, sold tobacco and patent medicines",
+    "all_reference_answers": [
+      "ingredients for medicines, sold tobacco and patent medicines",
+      "medicines"
+    ],
+    "evidence_span": "The pharma (as it was referred to) often operated through a retail shop which, in addition to ingredients for medicines, sold tobacco and patent medicines."
+  },
+  {
+    "question_id": "test_03",
+    "split": "test",
+    "doc_id": "doc_10",
+    "title": "Construction",
+    "squad_id": "57273a465951b619008f86ff",
+    "question": "What is the process of constructing a building or infrastructure?",
+    "is_impossible": false,
+    "reference_answer": "Construction",
+    "all_reference_answers": [
+      "Construction"
+    ],
+    "evidence_span": "Construction is the process of constructing a building or infrastructure."
+  },
+  {
+    "question_id": "test_04",
+    "split": "test",
+    "doc_id": "doc_10",
+    "title": "Construction",
+    "squad_id": "57273a465951b619008f8700",
+    "question": "What typically involves mass production of similar items without a designated purchaser?",
+    "is_impossible": false,
+    "reference_answer": "manufacturing",
+    "all_reference_answers": [
+      "manufacturing"
+    ],
+    "evidence_span": "Construction differs from manufacturing in that manufacturing typically involves mass production of similar items without a designated purchaser, while construction typically takes place on location for a known client."
+  },
+  {
+    "question_id": "test_05",
+    "split": "test",
+    "doc_id": "doc_11",
+    "title": "Harvard University",
+    "squad_id": "5727aa413acd2414000de921",
+    "question": "What individual is the school named after?",
+    "is_impossible": false,
+    "reference_answer": "John Harvard",
+    "all_reference_answers": [
+      "John Harvard"
+    ],
+    "evidence_span": "Established originally by the Massachusetts legislature and soon thereafter named for John Harvard (its first benefactor), Harvard is the United States' oldest institution of higher learning, and the Harvard Corporation (formally, the President and Fellows of Harvard College) is its first chartered corporation."
+  },
+  {
+    "question_id": "test_06",
+    "split": "test",
+    "doc_id": "doc_11",
+    "title": "Harvard University",
+    "squad_id": "5727aa413acd2414000de922",
+    "question": "When did the undergraduate program become coeducational?",
+    "is_impossible": false,
+    "reference_answer": "1977",
+    "all_reference_answers": [
+      "1977"
+    ],
+    "evidence_span": "The undergraduate college became coeducational after its 1977 merger with Radcliffe College."
+  },
+  {
+    "question_id": "test_07",
+    "split": "test",
+    "doc_id": "doc_12",
+    "title": "Economic inequality",
+    "squad_id": "5727e8424b864d1900163fc0",
+    "question": "How many Americans are richer than more than half of all citizens?",
+    "is_impossible": false,
+    "reference_answer": "400",
+    "all_reference_answers": [
+      "400"
+    ],
+    "evidence_span": "According to PolitiFact the top 400 richest Americans \"have more wealth than half of all Americans combined.\" According to the New York Times on July 22, 2014, the \"richest 1 percent in the United States now own more wealth than the bottom 90 percent\"."
+  },
+  {
+    "question_id": "test_08",
+    "split": "test",
+    "doc_id": "doc_12",
+    "title": "Economic inequality",
+    "squad_id": "5727e8424b864d1900163fc1",
+    "question": "What publication printed that the wealthiest 1% have more money than those in the bottom 90%?",
+    "is_impossible": false,
+    "reference_answer": "New York Times",
+    "all_reference_answers": [
+      "New York Times"
+    ],
+    "evidence_span": "According to PolitiFact the top 400 richest Americans \"have more wealth than half of all Americans combined.\" According to the New York Times on July 22, 2014, the \"richest 1 percent in the United States now own more wealth than the bottom 90 percent\"."
+  },
+  {
+    "question_id": "test_09",
+    "split": "test",
+    "doc_id": "doc_13",
+    "title": "Yuan dynasty",
+    "squad_id": "57285ed5ff5b5019007da1b6",
+    "question": "What is the Chinese name for the Yuan dynasty?",
+    "is_impossible": false,
+    "reference_answer": "Yuán Cháo",
+    "all_reference_answers": [
+      "Yuán Cháo",
+      "元朝"
+    ],
+    "evidence_span": "The Yuan dynasty (Chinese: 元朝; pinyin: Yuán Cháo), officially the Great Yuan (Chinese: 大元; pinyin: Dà Yuán; Mongolian: Yehe Yuan Ulus[a]), was the empire or ruling dynasty of China established by Kublai Khan, leader of the Mongolian Borjigin clan."
+  },
+  {
+    "question_id": "test_10",
+    "split": "test",
+    "doc_id": "doc_13",
+    "title": "Yuan dynasty",
+    "squad_id": "57285ed5ff5b5019007da1b7",
+    "question": "What is the Yuan dynasty's official name?",
+    "is_impossible": false,
+    "reference_answer": "the Great Yuan",
+    "all_reference_answers": [
+      "the Great Yuan"
+    ],
+    "evidence_span": "The Yuan dynasty (Chinese: 元朝; pinyin: Yuán Cháo), officially the Great Yuan (Chinese: 大元; pinyin: Dà Yuán; Mongolian: Yehe Yuan Ulus[a]), was the empire or ruling dynasty of China established by Kublai Khan, leader of the Mongolian Borjigin clan."
+  },
+  {
+    "question_id": "test_11",
+    "split": "test",
+    "doc_id": "doc_14",
+    "title": "Intergovernmental Panel on Climate Change",
+    "squad_id": "57293b843f37b31900478133",
+    "question": "What organization is the IPCC a part of?",
+    "is_impossible": false,
+    "reference_answer": "the United Nations",
+    "all_reference_answers": [
+      "the United Nations"
+    ],
+    "evidence_span": "The Intergovernmental Panel on Climate Change (IPCC) is a scientific intergovernmental body under the auspices of the United Nations, set up at the request of member governments."
+  },
+  {
+    "question_id": "test_12",
+    "split": "test",
+    "doc_id": "doc_14",
+    "title": "Intergovernmental Panel on Climate Change",
+    "squad_id": "57293b843f37b31900478134",
+    "question": "What UN organizations established the IPCC?",
+    "is_impossible": false,
+    "reference_answer": "the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP)",
+    "all_reference_answers": [
+      "the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP)",
+      "World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP),"
+    ],
+    "evidence_span": "It was first established in 1988 by two United Nations organizations, the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP), and later endorsed by the United Nations General Assembly through Resolution 43/53."
+  },
+  {
+    "question_id": "test_13",
+    "split": "test",
+    "doc_id": "doc_15",
+    "title": "Rhine",
+    "squad_id": "572f5533a23a5019007fc55c",
+    "question": "Where does the Rhine empty?",
+    "is_impossible": false,
+    "reference_answer": "North Sea",
+    "all_reference_answers": [
+      "North Sea",
+      "the North Sea in the Netherlands"
+    ],
+    "evidence_span": "The Rhine (Romansh: Rein, German: Rhein, French: le Rhin, Dutch: Rijn) is a European river that begins in the Swiss canton of Graubünden in the southeastern Swiss Alps, forms part of the Swiss-Austrian, Swiss-Liechtenstein border, Swiss-German and then the Franco-German border, then flows through the Rhineland and eventually empties into the North Sea in the Netherlands."
+  },
+  {
+    "question_id": "test_14",
+    "split": "test",
+    "doc_id": "doc_15",
+    "title": "Rhine",
+    "squad_id": "572f5533a23a5019007fc55d",
+    "question": "What is the largest city the Rhine runs through?",
+    "is_impossible": false,
+    "reference_answer": "Cologne, Germany",
+    "all_reference_answers": [
+      "Cologne, Germany",
+      "Cologne"
+    ],
+    "evidence_span": "The biggest city on the river Rhine is Cologne, Germany with a population of more than 1,050,000 people."
+  },
+  {
+    "question_id": "test_15",
+    "split": "test",
+    "doc_id": "doc_16",
+    "title": "Islamism",
+    "squad_id": "572ff626947a6a140053ce8e",
+    "question": "What is an Islamic revival movement?",
+    "is_impossible": false,
+    "reference_answer": "Islamism",
+    "all_reference_answers": [
+      "Islamism"
+    ],
+    "evidence_span": "Islamism, also known as Political Islam (Arabic: إسلام سياسي‎ islām siyāsī), is an Islamic revival movement often characterized by moral conservatism, literalism, and the attempt \"to implement Islamic values in all spheres of life.\" Islamism favors the reordering of government and society in accordance with the Shari'a."
+  },
+  {
+    "question_id": "test_16",
+    "split": "test",
+    "doc_id": "doc_16",
+    "title": "Islamism",
+    "squad_id": "572ff626947a6a140053ce8f",
+    "question": "What aspects of life does Islamism seek to integrate itself into?",
+    "is_impossible": false,
+    "reference_answer": "all spheres of life.",
+    "all_reference_answers": [
+      "all spheres of life.",
+      "all spheres of life",
+      "all spheres"
+    ],
+    "evidence_span": "Islamism, also known as Political Islam (Arabic: إسلام سياسي‎ islām siyāsī), is an Islamic revival movement often characterized by moral conservatism, literalism, and the attempt \"to implement Islamic values in all spheres of life.\" Islamism favors the reordering of government and society in accordance with the Shari'a."
+  },
+  {
+    "question_id": "test_17",
+    "split": "test",
+    "doc_id": "doc_09",
+    "title": "Pharmacy",
+    "squad_id": "5a6cb5c14eec6b001a80a624",
+    "question": "What did pharma not sell?",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_09 ('Pharmacy'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  },
+  {
+    "question_id": "test_18",
+    "split": "test",
+    "doc_id": "doc_10",
+    "title": "Construction",
+    "squad_id": "5a234eef82b03a001a4aa76a",
+    "question": "What involves limited production with a designated purchase?",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_10 ('Construction'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  },
+  {
+    "question_id": "test_19",
+    "split": "test",
+    "doc_id": "doc_11",
+    "title": "Harvard University",
+    "squad_id": "5a81ee4b31013a001a334f9d",
+    "question": "What distinction does Radcliffe College have among universities?",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_11 ('Harvard University'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  },
+  {
+    "question_id": "test_20",
+    "split": "test",
+    "doc_id": "doc_12",
+    "title": "Economic inequality",
+    "squad_id": "5ad2434fd7d075001a4289d6",
+    "question": "How many Americans are richer than less than half of all citizens?",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_12 ('Economic inequality'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  }
+]

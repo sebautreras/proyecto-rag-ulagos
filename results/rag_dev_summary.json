@@ -1,0 +1,52 @@
+{
+  "selected_config": {
+    "name": "config_A_350_k3",
+    "chunk_size": 350,
+    "chunk_overlap": 60,
+    "top_k": 3
+  },
+  "configs": [
+    {
+      "config": "config_A_350_k3",
+      "chunk_size": 350,
+      "chunk_overlap": 60,
+      "top_k": 3,
+      "total_chunks_indexed": 54,
+      "recall_at_k_mean": 0.9375,
+      "precision_at_k_mean": 0.4583,
+      "doc_hit_rate_at_k": 1.0,
+      "answerable_em": 0.8125,
+      "answerable_f1": 0.8689,
+      "unanswerable_abstention_acc": 0.0,
+      "overall_em": 0.65,
+      "overall_f1": 0.6951,
+      "mean_inference_ms": 973.72,
+      "relevance_definition": "Un chunk es relevante si pertenece al doc_id esperado AND contiene la respuesta normalizada o >=50% de los tokens del evidence_span.",
+      "denominators": {
+        "Precision@k": "k = 3 fragmentos recuperados por consulta",
+        "Recall@k": "total_relevant_in_corpus = cantidad total de chunks relevantes en el índice para esa pregunta"
+      }
+    },
+    {
+      "config": "config_B_650_k5",
+      "chunk_size": 650,
+      "chunk_overlap": 120,
+      "top_k": 5,
+      "total_chunks_indexed": 28,
+      "recall_at_k_mean": 1.0,
+      "precision_at_k_mean": 0.2375,
+      "doc_hit_rate_at_k": 1.0,
+      "answerable_em": 0.75,
+      "answerable_f1": 0.84,
+      "unanswerable_abstention_acc": 0.0,
+      "overall_em": 0.6,
+      "overall_f1": 0.672,
+      "mean_inference_ms": 2190.04,
+      "relevance_definition": "Un chunk es relevante si pertenece al doc_id esperado AND contiene la respuesta normalizada o >=50% de los tokens del evidence_span.",
+      "denominators": {
+        "Precision@k": "k = 5 fragmentos recuperados por consulta",
+        "Recall@k": "total_relevant_in_corpus = cantidad total de chunks relevantes en el índice para esa pregunta"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+notebooks
+results
+data/raw/dev-v2.0.json

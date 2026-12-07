@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datos descargados pesados (se reproducen con src/build_corpus.py)
+data/raw/dev-v2.0.json
+
+# Vector store / indices generados localmente
+data/index/
+*.sqlite3

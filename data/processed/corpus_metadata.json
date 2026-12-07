@@ -1,0 +1,146 @@
+{
+  "corpus_name": "Stanford Question Answering Dataset (SQuAD 2.0) — Subconjunto controlado",
+  "topic": "Conocimiento general enciclopédico multisectorial (artículos de Wikipedia)",
+  "provenance": "Stanford NLP / Rajpurkar et al. (2018)",
+  "source_url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "reference_urls": [
+    "https://rajpurkar.github.io/SQuAD-explorer/",
+    "https://www.kaggle.com/datasets/stanfordu/stanford-question-answering-dataset"
+  ],
+  "access_date": "2026-12-07",
+  "license": "Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)",
+  "redistribution_allowed": true,
+  "language": "Inglés (en) — declarado explícitamente, sin traducción automática",
+  "formats": [
+    "JSON (origen y corpus procesado)",
+    "TXT (unidades documentales limpias)"
+  ],
+  "document_count": 16,
+  "total_characters": 12713,
+  "total_words": 1951,
+  "inclusion_criteria": [
+    "Párrafos provenientes de dev-v2.0.json entre 450 y 1500 caracteres",
+    "Máximo 1 párrafo por artículo temático para evitar redundancia",
+    "Presencia de al menos 2 preguntas respondibles con evidencia literal y 1 pregunta no respondible"
+  ],
+  "exclusion_and_cleaning": [
+    "Deduplicación estricta por hash SHA-256 sobre contexto normalizado",
+    "Normalización de espacios en blanco",
+    "Separación estricta entre unidades documentales (corpus) y preguntas/respuestas de evaluación"
+  ],
+  "pretraining_contamination_note": "SQuAD 2.0 es un benchmark público ampliamente difundido; es probable que sus artículos hayan formado parte del preentrenamiento de uno o más modelos evaluados.",
+  "evaluation_splits": {
+    "dev": {
+      "total": 20,
+      "answerable": 16,
+      "unanswerable": 4,
+      "doc_ids": [
+        "doc_01",
+        "doc_02",
+        "doc_03",
+        "doc_04",
+        "doc_05",
+        "doc_06",
+        "doc_07",
+        "doc_08"
+      ]
+    },
+    "test": {
+      "total": 20,
+      "answerable": 16,
+      "unanswerable": 4,
+      "doc_ids": [
+        "doc_09",
+        "doc_10",
+        "doc_11",
+        "doc_12",
+        "doc_13",
+        "doc_14",
+        "doc_15",
+        "doc_16"
+      ]
+    }
+  },
+  "document_ids": [
+    {
+      "doc_id": "doc_01",
+      "title": "Normans",
+      "sha256": "41aba3af67891e9d6fae4db1f8ea1e97281eb9e6198e80a7c8b3873ffb4211c4"
+    },
+    {
+      "doc_id": "doc_02",
+      "title": "Southern California",
+      "sha256": "a02c09129a3943ec4a4681ecbc876dacaf33a67356c7dc3ff213379a80a6f54e"
+    },
+    {
+      "doc_id": "doc_03",
+      "title": "Victoria (Australia)",
+      "sha256": "d520ed7bd96daccdc73a436b46b357b441f22f94ad9450d32ee77d17f677fc30"
+    },
+    {
+      "doc_id": "doc_04",
+      "title": "Steam engine",
+      "sha256": "2236bb2a43be95ef66f0c554bee870ba6e644e17f89e6196f6c30f1b7ee836c0"
+    },
+    {
+      "doc_id": "doc_05",
+      "title": "1973 oil crisis",
+      "sha256": "93cee5c52c8b17c7396fbefa683deef3051bf0b7eba0fd8bc0eebc6de95e2d9f"
+    },
+    {
+      "doc_id": "doc_06",
+      "title": "Amazon rainforest",
+      "sha256": "32ef2e4b38af59716f660f2a882ea896af88e23d8bbc0f62b63d56326d81f002"
+    },
+    {
+      "doc_id": "doc_07",
+      "title": "Fresno, California",
+      "sha256": "b6225f651f4df4c4150403397a53390ff7c5b87f28295c76a1f4883d800390d6"
+    },
+    {
+      "doc_id": "doc_08",
+      "title": "Black Death",
+      "sha256": "c96c2e005f881945a1b2bfb1d4614321df309ab0f700a264d444bd2a416be529"
+    },
+    {
+      "doc_id": "doc_09",
+      "title": "Pharmacy",
+      "sha256": "d75f7f8c89881afa9f5d45126936a66d764ff59c9adf1f776b1c7653d8095b91"
+    },
+    {
+      "doc_id": "doc_10",
+      "title": "Construction",
+      "sha256": "6815df519f558a87b3889933f9cad38574f3ed0859e3bef28c50331f3c92b4ac"
+    },
+    {
+      "doc_id": "doc_11",
+      "title": "Harvard University",
+      "sha256": "cc154ebdd1781bd9cac9a664d5d5a729ffb93927dd811c157f69731eabae9275"
+    },
+    {
+      "doc_id": "doc_12",
+      "title": "Economic inequality",
+      "sha256": "264cc95edc8273aca4f51a847f02fa5a4d54c709ca742e18c7b8e349726071a7"
+    },
+    {
+      "doc_id": "doc_13",
+      "title": "Yuan dynasty",
+      "sha256": "2b9a52ee0b391d35bcb76acb9700b3fe2e9b7932465713ca225b14fcb3b2ad5b"
+    },
+    {
+      "doc_id": "doc_14",
+      "title": "Intergovernmental Panel on Climate Change",
+      "sha256": "b8df4883961e4de01109c2bd2ac7c6cef1df31e4b61d83d3c434b1c320868064"
+    },
+    {
+      "doc_id": "doc_15",
+      "title": "Rhine",
+      "sha256": "31dae4d244dac7e0e8e34bec6be137aa19627058b42c60d9b5563afee3c603ec"
+    },
+    {
+      "doc_id": "doc_16",
+      "title": "Islamism",
+      "sha256": "0532501cb78cc99192cb2e76028c78ecaf558e43f831e2c38f761c102cc2cd5e"
+    }
+  ]
+}

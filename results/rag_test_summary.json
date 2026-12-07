@@ -1,0 +1,32 @@
+{
+  "selected_config": {
+    "name": "config_A_350_k3",
+    "chunk_size": 350,
+    "chunk_overlap": 60,
+    "top_k": 3
+  },
+  "comparison": {
+    "baseline_no_docs": {
+      "answerable_em": 0.3125,
+      "answerable_f1": 0.3854,
+      "false_abstention_rate": 0.125,
+      "unanswerable_abstention_acc": 0.25,
+      "overall_em": 0.3,
+      "overall_f1": 0.3583,
+      "recall_at_k": null,
+      "precision_at_k": null,
+      "mean_inference_ms": 351.91
+    },
+    "rag_system": {
+      "answerable_em": 0.75,
+      "answerable_f1": 0.8583,
+      "false_abstention_rate": 0.0,
+      "unanswerable_abstention_acc": 0.25,
+      "overall_em": 0.65,
+      "overall_f1": 0.7367,
+      "recall_at_k": 0.9531,
+      "precision_at_k": 0.5208,
+      "mean_inference_ms": 1061.97
+    }
+  }
+}

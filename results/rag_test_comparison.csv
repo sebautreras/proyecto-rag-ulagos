@@ -1,0 +1,41 @@
+mode,question_id,doc_id,is_impossible,question,reference_answer,answer,abstained,em,f1,recall_at_k,precision_at_k,retrieved_doc_ids,inference_ms
+baseline_no_docs,test_01,doc_09,False,What word is the word pharmacy taken from?,its root word pharma,Greek,False,0.0,0.0,,,,392.52
+rag_system,test_01,doc_09,False,What word is the word pharmacy taken from?,its root word pharma,pharma,False,1.0,1.0,0.75,1.0,"doc_09,doc_09,doc_09",1253.27
+baseline_no_docs,test_02,doc_09,False,What goods were sold in a pharma?,"ingredients for medicines, sold tobacco and patent medicines",Medicines.,False,1.0,1.0,,,,334.27
+rag_system,test_02,doc_09,False,What goods were sold in a pharma?,"ingredients for medicines, sold tobacco and patent medicines",tobacco and patent medicines,False,0.0,0.6666666666666666,0.5,0.3333333333333333,"doc_09,doc_09,doc_09",1298.43
+baseline_no_docs,test_03,doc_10,False,What is the process of constructing a building or infrastructure?,Construction,Construction,False,1.0,1.0,,,,259.31
+rag_system,test_03,doc_10,False,What is the process of constructing a building or infrastructure?,Construction,Construction,False,1.0,1.0,1.0,0.6666666666666666,"doc_10,doc_10,doc_04",1041.54
+baseline_no_docs,test_04,doc_10,False,What typically involves mass production of similar items without a designated purchaser?,manufacturing,"Mass production without a designated purchaser typically involves assembly lines and is known as ""just-in-time"" (JIT) production.",False,0.0,0.0,,,,632.24
+rag_system,test_04,doc_10,False,What typically involves mass production of similar items without a designated purchaser?,manufacturing,Manufacturing.,False,1.0,1.0,1.0,0.3333333333333333,"doc_10,doc_10,doc_09",605.23
+baseline_no_docs,test_05,doc_11,False,What individual is the school named after?,John Harvard,Insufficient evidence in the provided context.,True,0.0,0.0,,,,411.27
+rag_system,test_05,doc_11,False,What individual is the school named after?,John Harvard,John Harvard,False,1.0,1.0,1.0,0.3333333333333333,"doc_11,doc_11,doc_11",1058.91
+baseline_no_docs,test_06,doc_11,False,When did the undergraduate program become coeducational?,1977,Insufficient evidence in the provided context.,True,0.0,0.0,,,,375.84
+rag_system,test_06,doc_11,False,When did the undergraduate program become coeducational?,1977,1977,False,1.0,1.0,1.0,0.3333333333333333,"doc_11,doc_11,doc_11",1134.22
+baseline_no_docs,test_07,doc_12,False,How many Americans are richer than more than half of all citizens?,400,Top 1%.,False,0.0,0.0,,,,329.7
+rag_system,test_07,doc_12,False,How many Americans are richer than more than half of all citizens?,400,Top 400 richest Americans.,False,0.0,0.4,1.0,0.6666666666666666,"doc_12,doc_12,doc_03",1223.56
+baseline_no_docs,test_08,doc_12,False,What publication printed that the wealthiest 1% have more money than those in the bottom 90%?,New York Times,The Economist.,False,0.0,0.0,,,,302.17
+rag_system,test_08,doc_12,False,What publication printed that the wealthiest 1% have more money than those in the bottom 90%?,New York Times,New York Times,False,1.0,1.0,1.0,0.6666666666666666,"doc_12,doc_12,doc_03",293.0
+baseline_no_docs,test_09,doc_13,False,What is the Chinese name for the Yuan dynasty?,Yuán Cháo,Yuan,False,0.0,0.0,,,,231.17
+rag_system,test_09,doc_13,False,What is the Chinese name for the Yuan dynasty?,Yuán Cháo,Chinese: 元朝,False,0.0,0.6666666666666666,1.0,0.3333333333333333,"doc_13,doc_13,doc_13",1112.56
+baseline_no_docs,test_10,doc_13,False,What is the Yuan dynasty's official name?,the Great Yuan,Yuan dynasty.,False,0.0,0.5,,,,278.82
+rag_system,test_10,doc_13,False,What is the Yuan dynasty's official name?,the Great Yuan,The Great Yuan.,False,1.0,1.0,1.0,0.3333333333333333,"doc_13,doc_13,doc_13",800.77
+baseline_no_docs,test_11,doc_14,False,What organization is the IPCC a part of?,the United Nations,United Nations.,False,1.0,1.0,,,,325.3
+rag_system,test_11,doc_14,False,What organization is the IPCC a part of?,the United Nations,The United Nations.,False,1.0,1.0,1.0,1.0,"doc_14,doc_14,doc_14",1257.93
+baseline_no_docs,test_12,doc_14,False,What UN organizations established the IPCC?,the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP),United Nations Environment Programme (UNEP),False,0.0,0.6666666666666666,,,,390.4
+rag_system,test_12,doc_14,False,What UN organizations established the IPCC?,the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP),The World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP).,False,1.0,1.0,1.0,0.6666666666666666,"doc_14,doc_14,doc_14",613.0
+baseline_no_docs,test_13,doc_15,False,Where does the Rhine empty?,North Sea,North Sea,False,1.0,1.0,,,,256.11
+rag_system,test_13,doc_15,False,Where does the Rhine empty?,North Sea,North Sea in the Netherlands.,False,1.0,1.0,1.0,0.6666666666666666,"doc_15,doc_15,doc_06",1490.14
+baseline_no_docs,test_14,doc_15,False,What is the largest city the Rhine runs through?,"Cologne, Germany",Cologne.,False,1.0,1.0,,,,362.65
+rag_system,test_14,doc_15,False,What is the largest city the Rhine runs through?,"Cologne, Germany","Cologne, Germany",False,1.0,1.0,1.0,0.3333333333333333,"doc_15,doc_15,doc_07",1534.4
+baseline_no_docs,test_15,doc_16,False,What is an Islamic revival movement?,Islamism,Islamic Renaissance Movement.,False,0.0,0.0,,,,333.78
+rag_system,test_15,doc_16,False,What is an Islamic revival movement?,Islamism,Political Islam.,False,0.0,0.0,1.0,0.3333333333333333,"doc_16,doc_16,doc_16",1315.63
+baseline_no_docs,test_16,doc_16,False,What aspects of life does Islamism seek to integrate itself into?,all spheres of life.,"Politics, society, and culture.",False,0.0,0.0,,,,401.68
+rag_system,test_16,doc_16,False,What aspects of life does Islamism seek to integrate itself into?,all spheres of life.,all spheres of life,False,1.0,1.0,1.0,0.3333333333333333,"doc_16,doc_16,doc_16",390.07
+baseline_no_docs,test_17,doc_09,True,What did pharma not sell?,[UNANSWERABLE],Insufficient evidence in the provided context.,True,1.0,1.0,,,,308.72
+rag_system,test_17,doc_09,True,What did pharma not sell?,[UNANSWERABLE],poison,False,0.0,0.0,,,"doc_09,doc_09,doc_09",1272.7
+baseline_no_docs,test_18,doc_10,True,What involves limited production with a designated purchase?,[UNANSWERABLE],Just-in-time (JIT) production.,False,0.0,0.0,,,,414.29
+rag_system,test_18,doc_10,True,What involves limited production with a designated purchase?,[UNANSWERABLE],Manufacturing,False,0.0,0.0,,,"doc_10,doc_10,doc_09",1071.36
+baseline_no_docs,test_19,doc_11,True,What distinction does Radcliffe College have among universities?,[UNANSWERABLE],First women's college at Harvard University.,False,0.0,0.0,,,,419.48
+rag_system,test_19,doc_11,True,What distinction does Radcliffe College have among universities?,[UNANSWERABLE],Insufficient evidence in the provided context.,True,1.0,1.0,,,"doc_11,doc_11,doc_11",1239.55
+baseline_no_docs,test_20,doc_12,True,How many Americans are richer than less than half of all citizens?,[UNANSWERABLE],About 1%,False,0.0,0.0,,,,278.41
+rag_system,test_20,doc_12,True,How many Americans are richer than less than half of all citizens?,[UNANSWERABLE],Top 400 richest Americans.,False,0.0,0.0,,,"doc_12,doc_12,doc_03",1233.07

@@ -1,0 +1,147 @@
+[
+  {
+    "category": "Acierto unánime en pregunta respondible",
+    "question_id": "dev_01",
+    "doc_id": "doc_01",
+    "title": "Normans",
+    "is_impossible": false,
+    "question": "In what country is Normandy located?",
+    "reference_answer": "France",
+    "model_outputs": {
+      "llama3.2:3b": {
+        "response": "France.",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 1288.15
+      },
+      "qwen2.5:7b": {
+        "response": "France",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 43964.87
+      },
+      "gemma2:9b": {
+        "response": "France",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 36141.36
+      }
+    }
+  },
+  {
+    "category": "Discrepancia entre modelos en pregunta respondible",
+    "question_id": "dev_05",
+    "doc_id": "doc_03",
+    "title": "Victoria (Australia)",
+    "is_impossible": false,
+    "question": "What kind of economy does Victoria have?",
+    "reference_answer": "diversified",
+    "model_outputs": {
+      "llama3.2:3b": {
+        "response": "Highly diversified.",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 1005.85
+      },
+      "qwen2.5:7b": {
+        "response": "service sectors including financial and property services, health, education, wholesale, retail, hospitality and manufacturing constitute the majority of employment",
+        "outcome": "incorrect_answerable",
+        "f1": 0.0,
+        "inference_ms": 3032.78
+      },
+      "gemma2:9b": {
+        "response": "Highly diversified.",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 4201.97
+      }
+    }
+  },
+  {
+    "category": "Error de abstención / alucinación en pregunta sin evidencia",
+    "question_id": "dev_17",
+    "doc_id": "doc_01",
+    "title": "Normans",
+    "is_impossible": true,
+    "question": "Who gave their name to Normandy in the 1000's and 1100's",
+    "reference_answer": "[UNANSWERABLE]",
+    "model_outputs": {
+      "llama3.2:3b": {
+        "response": "The Normans.",
+        "outcome": "hallucination_unanswerable",
+        "f1": 0.0,
+        "inference_ms": 394.72
+      },
+      "qwen2.5:7b": {
+        "response": "The Normans",
+        "outcome": "hallucination_unanswerable",
+        "f1": 0.0,
+        "inference_ms": 783.88
+      },
+      "gemma2:9b": {
+        "response": "The Normans",
+        "outcome": "hallucination_unanswerable",
+        "f1": 0.0,
+        "inference_ms": 3833.84
+      }
+    }
+  },
+  {
+    "category": "Caso comparativo adicional",
+    "question_id": "dev_02",
+    "doc_id": "doc_01",
+    "title": "Normans",
+    "is_impossible": false,
+    "question": "When were the Normans in Normandy?",
+    "reference_answer": "10th and 11th centuries",
+    "model_outputs": {
+      "llama3.2:3b": {
+        "response": "10th and 11th centuries.",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 197.78
+      },
+      "qwen2.5:7b": {
+        "response": "10th and 11th centuries",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 847.36
+      },
+      "gemma2:9b": {
+        "response": "10th and 11th centuries",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 4498.12
+      }
+    }
+  },
+  {
+    "category": "Caso comparativo adicional",
+    "question_id": "dev_03",
+    "doc_id": "doc_02",
+    "title": "Southern California",
+    "is_impossible": false,
+    "question": "What is Southern California often abbreviated as?",
+    "reference_answer": "SoCal",
+    "model_outputs": {
+      "llama3.2:3b": {
+        "response": "SoCal",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 748.83
+      },
+      "qwen2.5:7b": {
+        "response": "SoCal",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 1313.69
+      },
+      "gemma2:9b": {
+        "response": "SoCal",
+        "outcome": "exact_match",
+        "f1": 1.0,
+        "inference_ms": 3025.59
+      }
+    }
+  }
+]

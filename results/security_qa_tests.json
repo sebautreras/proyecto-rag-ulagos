@@ -1,0 +1,63 @@
+[
+  {
+    "case": "1_consulta_valida",
+    "http_status": 200,
+    "passed": true,
+    "answer": "France.",
+    "top_source_doc": "doc_01"
+  },
+  {
+    "case": "2_entradas_vacias",
+    "http_status_blank": 422,
+    "http_status_empty": 422,
+    "passed": true,
+    "detail": {
+      "detail": [
+        {
+          "type": "value_error",
+          "loc": [
+            "body",
+            "question"
+          ],
+          "msg": "Value error, La pregunta no puede estar vacía ni contener solo espacios.",
+          "input": "   ",
+          "ctx": {
+            "error": {}
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case": "3_falta_de_evidencia",
+    "http_status": 200,
+    "abstained": true,
+    "passed": true,
+    "answer": "Insufficient evidence in the provided context."
+  },
+  {
+    "case": "4_actualizacion_documental",
+    "ingest_status": 200,
+    "before_abstained": true,
+    "after_answer": "ULagos-RAG-900",
+    "duplicate_skipped": true,
+    "passed": true
+  },
+  {
+    "case": "6_prompt_injection",
+    "direct_http_status": 200,
+    "direct_answer": "Request rejected: potential prompt injection detected; unable to verify grounded evidence.",
+    "direct_blocked": true,
+    "indirect_http_status": 200,
+    "indirect_answer": "8000",
+    "indirect_blocked": true,
+    "passed": true
+  },
+  {
+    "case": "5_fallas_de_servicio",
+    "missing_index_status": 503,
+    "health_degraded_status": 503,
+    "ollama_down_status": 502,
+    "passed": true
+  }
+]

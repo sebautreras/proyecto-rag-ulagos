@@ -1,0 +1,293 @@
+[
+  {
+    "question_id": "dev_01",
+    "split": "dev",
+    "doc_id": "doc_01",
+    "title": "Normans",
+    "squad_id": "56ddde6b9a695914005b9628",
+    "question": "In what country is Normandy located?",
+    "is_impossible": false,
+    "reference_answer": "France",
+    "all_reference_answers": [
+      "France"
+    ],
+    "evidence_span": "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France."
+  },
+  {
+    "question_id": "dev_02",
+    "split": "dev",
+    "doc_id": "doc_01",
+    "title": "Normans",
+    "squad_id": "56ddde6b9a695914005b9629",
+    "question": "When were the Normans in Normandy?",
+    "is_impossible": false,
+    "reference_answer": "10th and 11th centuries",
+    "all_reference_answers": [
+      "10th and 11th centuries",
+      "in the 10th and 11th centuries"
+    ],
+    "evidence_span": "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France."
+  },
+  {
+    "question_id": "dev_03",
+    "split": "dev",
+    "doc_id": "doc_02",
+    "title": "Southern California",
+    "squad_id": "5705e26d75f01819005e76d4",
+    "question": "What is Southern California often abbreviated as?",
+    "is_impossible": false,
+    "reference_answer": "SoCal",
+    "all_reference_answers": [
+      "SoCal"
+    ],
+    "evidence_span": "Southern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 10 counties."
+  },
+  {
+    "question_id": "dev_04",
+    "split": "dev",
+    "doc_id": "doc_02",
+    "title": "Southern California",
+    "squad_id": "5705e26d75f01819005e76d5",
+    "question": "Despite being traditionall described as \"eight counties\", how many counties does this region actually have?",
+    "is_impossible": false,
+    "reference_answer": "10 counties",
+    "all_reference_answers": [
+      "10 counties",
+      "10"
+    ],
+    "evidence_span": "Southern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 10 counties."
+  },
+  {
+    "question_id": "dev_05",
+    "split": "dev",
+    "doc_id": "doc_03",
+    "title": "Victoria (Australia)",
+    "squad_id": "570d2417fed7b91900d45c3d",
+    "question": "What kind of economy does Victoria have?",
+    "is_impossible": false,
+    "reference_answer": "diversified",
+    "all_reference_answers": [
+      "diversified",
+      "highly diversified"
+    ],
+    "evidence_span": "The economy of Victoria is highly diversified: service sectors including financial and property services, health, education, wholesale, retail, hospitality and manufacturing constitute the majority of employment."
+  },
+  {
+    "question_id": "dev_06",
+    "split": "dev",
+    "doc_id": "doc_03",
+    "title": "Victoria (Australia)",
+    "squad_id": "570d2417fed7b91900d45c3e",
+    "question": "Where according to gross state product does Victoria rank in Australia?",
+    "is_impossible": false,
+    "reference_answer": "second",
+    "all_reference_answers": [
+      "second"
+    ],
+    "evidence_span": "Victoria's total gross state product (GSP) is ranked second in Australia, although Victoria is ranked fourth in terms of GSP per capita because of its limited mining activity."
+  },
+  {
+    "question_id": "dev_07",
+    "split": "dev",
+    "doc_id": "doc_04",
+    "title": "Steam engine",
+    "squad_id": "57112686b654c5140001fbd3",
+    "question": "Along with geothermal and nuclear, what is a notable non-combustion heat source?",
+    "is_impossible": false,
+    "reference_answer": "solar",
+    "all_reference_answers": [
+      "solar",
+      "solar power",
+      "solar power, nuclear power or geothermal energy"
+    ],
+    "evidence_span": "Non-combustion heat sources such as solar power, nuclear power or geothermal energy may be used."
+  },
+  {
+    "question_id": "dev_08",
+    "split": "dev",
+    "doc_id": "doc_04",
+    "title": "Steam engine",
+    "squad_id": "57112686b654c5140001fbd4",
+    "question": "What ideal thermodynamic cycle analyzes the process by which steam engines work?",
+    "is_impossible": false,
+    "reference_answer": "Rankine",
+    "all_reference_answers": [
+      "Rankine",
+      "Rankine cycle"
+    ],
+    "evidence_span": "The ideal thermodynamic cycle used to analyze this process is called the Rankine cycle."
+  },
+  {
+    "question_id": "dev_09",
+    "split": "dev",
+    "doc_id": "doc_05",
+    "title": "1973 oil crisis",
+    "squad_id": "5725b33f6a3fe71400b8952d",
+    "question": "When did the 1973 oil crisis begin?",
+    "is_impossible": false,
+    "reference_answer": "October 1973",
+    "all_reference_answers": [
+      "October 1973",
+      "October",
+      "1973"
+    ],
+    "evidence_span": "The 1973 oil crisis began in October 1973 when the members of the Organization of Arab Petroleum Exporting Countries (OAPEC, consisting of the Arab members of OPEC plus Egypt and Syria) proclaimed an oil embargo."
+  },
+  {
+    "question_id": "dev_10",
+    "split": "dev",
+    "doc_id": "doc_05",
+    "title": "1973 oil crisis",
+    "squad_id": "5725b33f6a3fe71400b8952e",
+    "question": "What was the price of oil in March of 1974?",
+    "is_impossible": false,
+    "reference_answer": "nearly $12",
+    "all_reference_answers": [
+      "nearly $12",
+      "$12"
+    ],
+    "evidence_span": "By the end of the embargo in March 1974, the price of oil had risen from US$3 per barrel to nearly $12 globally; US prices were significantly higher."
+  },
+  {
+    "question_id": "dev_11",
+    "split": "dev",
+    "doc_id": "doc_06",
+    "title": "Amazon rainforest",
+    "squad_id": "5725b81b271a42140099d097",
+    "question": "Which name is also used to describe the Amazon rainforest in English?",
+    "is_impossible": false,
+    "reference_answer": "also known in English as Amazonia or the Amazon Jungle,",
+    "all_reference_answers": [
+      "also known in English as Amazonia or the Amazon Jungle,",
+      "Amazonia or the Amazon Jungle",
+      "Amazonia"
+    ],
+    "evidence_span": "The Amazon rainforest (Portuguese: Floresta Amazônica or Amazônia; Spanish: Selva Amazónica, Amazonía or usually Amazonia; French: Forêt amazonienne; Dutch: Amazoneregenwoud), also known in English as Amazonia or the Amazon Jungle, is a moist broadleaf forest that covers most of the Amazon basin of South America."
+  },
+  {
+    "question_id": "dev_12",
+    "split": "dev",
+    "doc_id": "doc_06",
+    "title": "Amazon rainforest",
+    "squad_id": "5725b81b271a42140099d098",
+    "question": "How many square kilometers of rainforest is covered in the basin?",
+    "is_impossible": false,
+    "reference_answer": "5,500,000 square kilometres (2,100,000 sq mi) are covered by the rainforest.",
+    "all_reference_answers": [
+      "5,500,000 square kilometres (2,100,000 sq mi) are covered by the rainforest.",
+      "5,500,000"
+    ],
+    "evidence_span": "This basin encompasses 7,000,000 square kilometres (2,700,000 sq mi), of which 5,500,000 square kilometres (2,100,000 sq mi) are covered by the rainforest."
+  },
+  {
+    "question_id": "dev_13",
+    "split": "dev",
+    "doc_id": "doc_07",
+    "title": "Fresno, California",
+    "squad_id": "5725ce4d38643c19005acd4d",
+    "question": "Which city is the fifth-largest city in California?",
+    "is_impossible": false,
+    "reference_answer": "Fresno",
+    "all_reference_answers": [
+      "Fresno"
+    ],
+    "evidence_span": "Fresno (/ˈfrɛznoʊ/ FREZ-noh), the county seat of Fresno County, is a city in the U.S."
+  },
+  {
+    "question_id": "dev_14",
+    "split": "dev",
+    "doc_id": "doc_07",
+    "title": "Fresno, California",
+    "squad_id": "5725ce4d38643c19005acd4e",
+    "question": "How far is Fresno from Los Angeles?",
+    "is_impossible": false,
+    "reference_answer": "220 miles (350 km)",
+    "all_reference_answers": [
+      "220 miles (350 km)"
+    ],
+    "evidence_span": "It is approximately 220 miles (350 km) northwest of Los Angeles, 170 miles (270 km) south of the state capital, Sacramento, or 185 miles (300 km) south of San Francisco."
+  },
+  {
+    "question_id": "dev_15",
+    "split": "dev",
+    "doc_id": "doc_08",
+    "title": "Black Death",
+    "squad_id": "57264684708984140094c123",
+    "question": "Where did the black death originate?",
+    "is_impossible": false,
+    "reference_answer": "the arid plains of Central Asia",
+    "all_reference_answers": [
+      "the arid plains of Central Asia",
+      "Central Asia"
+    ],
+    "evidence_span": "The Black Death is thought to have originated in the arid plains of Central Asia, where it then travelled along the Silk Road, reaching Crimea by 1343."
+  },
+  {
+    "question_id": "dev_16",
+    "split": "dev",
+    "doc_id": "doc_08",
+    "title": "Black Death",
+    "squad_id": "57264684708984140094c124",
+    "question": "How did the black death make it to the Mediterranean and Europe?",
+    "is_impossible": false,
+    "reference_answer": "merchant ships.",
+    "all_reference_answers": [
+      "merchant ships.",
+      "merchant ships",
+      "Silk Road"
+    ],
+    "evidence_span": "From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships."
+  },
+  {
+    "question_id": "dev_17",
+    "split": "dev",
+    "doc_id": "doc_01",
+    "title": "Normans",
+    "squad_id": "5ad39d53604f3c001a3fe8d1",
+    "question": "Who gave their name to Normandy in the 1000's and 1100's",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_01 ('Normans'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  },
+  {
+    "question_id": "dev_18",
+    "split": "dev",
+    "doc_id": "doc_02",
+    "title": "Southern California",
+    "squad_id": "5ad0178577cf76001a68698a",
+    "question": "What counties does the more extensive eight county definition of SoCal include?",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_02 ('Southern California'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  },
+  {
+    "question_id": "dev_19",
+    "split": "dev",
+    "doc_id": "doc_03",
+    "title": "Victoria (Australia)",
+    "squad_id": "5a6374de68151a001a9222e6",
+    "question": "What kind of education does Victoria have?",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_03 ('Victoria (Australia)'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  },
+  {
+    "question_id": "dev_20",
+    "split": "dev",
+    "doc_id": "doc_04",
+    "title": "Steam engine",
+    "squad_id": "5ad3bd8f604f3c001a3fef2d",
+    "question": "Along with geothermal and nuclear, what is a notable combustion heat source?",
+    "is_impossible": true,
+    "reference_answer": null,
+    "all_reference_answers": [],
+    "evidence_span": null,
+    "unanswerable_reason": "La pregunta consulta sobre un hecho o detalle ausente en doc_04 ('Steam engine'). Aunque el pasaje comparte palabras clave del tema, no contiene evidencia que permita responderla sin suponer o usar conocimiento externo."
+  }
+]
